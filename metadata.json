@@ -1,0 +1,6 @@
+{
+  "name": "Mero Sathi",
+  "description": "A social community Android app with real-time feeds, friends, private messaging, verified blue badge applications, and an admin moderation dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

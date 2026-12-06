@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Mero Sathi</string>
+    <string name="tagline">Connect, share, and grow with friends across your community.</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="nav_feed">Feed</string>
+    <string name="nav_friends">Friends</string>
+    <string name="nav_messages">Chats</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_profile">Profile</string>
+    <string name="whats_on_your_mind">What\'s on your mind?</string>
+    <string name="verified_badge_desc">Official verified account badge</string>
+    <string name="public_app_url" translatable="false">https://ais-pre-e3gi2aljtfaxoezej4ytzv-836283227085.asia-northeast1.run.app</string>
+    <string name="share_app_link">Share Mero Sathi Link</string>
+</resources>
