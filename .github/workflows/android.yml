@@ -22,9 +22,9 @@ jobs:
 
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
-    - name:Build with Gradle
-      run:       - name: Upload APK
-        uses: actions/upload-artifact@v4
-        with:
+    - name: Build with Gradle
+      run: ./gradlew assembleDebug
+        uses:       - name: Upload APK
+        with:uses: actions/upload-artifact@v4
           name: Mero-Sathi-APK
           path: app/build/outputs/apk/debug/*.apk
